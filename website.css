@@ -1,0 +1,117 @@
+footer {
+  background: linear-gradient(180deg, hwb(175 1% 7%), #145a32);
+  color: #fff;
+  padding: 50px 20px 20px;
+  position: relative;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+  overflow: hidden;
+}
+
+/* Curved top design */
+footer::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: #fff;
+  border-bottom-left-radius: 100% 50px;
+  border-bottom-right-radius: 100% 50px;
+}
+
+/* Footer content layout */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  text-align: left;
+  z-index: 1;
+  position: relative;
+}
+
+.footer-container div {
+  flex: 1;
+  margin: 20px;
+  min-width: 220px;
+}
+
+.footer-about h2 {
+  font-size: 1.8rem;
+  color: #d4edda;
+  margin-bottom: 10px;
+}
+
+.footer-about p {
+  line-height: 1.6;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #c3f3c0;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #028802;
+  text-decoration: underline;
+}
+
+/* Contact and social icons */
+.footer-contact a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  margin-right: 10px;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(12, 11, 11, 0.2);
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  footer::before {
+    height:60px;
+  }
+}

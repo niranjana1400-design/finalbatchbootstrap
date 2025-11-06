@@ -1,0 +1,42 @@
+body {
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images01.nicepagecdn.com/page/33/39/website-template-preview-3339901.jpg') center/cover no-repeat;
+  height: 90vh;
+}
+
+/* Product Cards */
+.product-card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn-primary {
+  background: #007bff;
+  border: none;
+}
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+/* Section Titles */
+h2 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
